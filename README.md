@@ -129,6 +129,7 @@ Niets is hier voor "omdat het mooi is" — alles is een tool die ik zelf gebruik
 | **CleanShot X** | Premium screenshot tool, annotation, cloud | $30 / Setapp | [cleanshot.com](https://cleanshot.com) |
 | **TextExpander** / **Espanso** | Text snippets met variabelen | Paid / Free | [espanso.org](https://espanso.org) |
 | **Bartender** | Menubar-organisator (opvolger Hidden Bar) | $16 | [bartender.net](https://bartender.net) |
+| **[Klakk](https://tryklakk.com/en/download/#website-mac)** | Mechanische toetsenbordgeluiden tijdens het typen, met regelbaar volume | 3 dagen proberen vanaf de eerste start, daarna eenmalig US$ 6,99 plus toepasselijke belasting ([officiële DMG](https://tryklakk.com/download/klakk.dmg)) |
 
 ---
 
